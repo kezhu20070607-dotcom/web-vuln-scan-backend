@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+instance/
+*.db
+.vscode/
+*.exe
+测试apifox/
